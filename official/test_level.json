@@ -1,0 +1,40 @@
+{
+	"title": "Test Level",
+	"artist": "Unknown",
+	"bpm": 0,
+	"lane_count": 3,
+	"scroll_speed": 600,
+	"segments": [
+		{"x": 0.0, "width": 8.0, "start": 0.0, "end": 3.0},
+		{"x": -2.0, "width": 8.0, "start": 3.0, "end": 5.0},
+		{"x": 2.0, "width": 8.0, "start": 5.0, "end": 7.0},
+		{"x": 0.0, "width": 8.0, "start": 7.0, "end": 10.0}
+	],
+	"notes": [
+		{"time": 1.0, "lane": 0},
+		{"time": 1.5, "lane": 1},
+		{"time": 2.0, "lane": 2},
+		{"time": 2.5, "lane": 1},
+		{"time": 3.0, "lane": 0},
+		{"time": 3.5, "lane": 2},
+		{"time": 4.0, "lane": 1},
+		{"time": 4.5, "lane": 0},
+		{"time": 5.0, "lane": 2},
+		{"time": 5.5, "lane": 1},
+		{"time": 6.0, "lane": 0},
+		{"time": 6.5, "lane": 1},
+		{"time": 7.0, "lane": 2},
+		{"time": 8.0, "lane": 0},
+		{"time": 9.0, "lane": 1}
+	],
+	"gems": [
+		{"time": 1.0, "x": 0.0},
+		{"time": 1.4, "x": 0.0},
+		{"time": 1.8, "x": 0.0},
+		{"time": 3.5, "x": -2.0},
+		{"time": 4.0, "x": -2.0},
+		{"time": 5.5, "x": 2.0},
+		{"time": 6.0, "x": 2.0},
+		{"time": 8.0, "x": 0.0}
+	]
+}

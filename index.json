@@ -1,0 +1,10 @@
+{
+	"beatmaps": [
+		{
+			"id": "test_level",
+			"title": "Test Level",
+			"artist": "Unknown",
+			"file": "official/test_level.json"
+		}
+	]
+}
