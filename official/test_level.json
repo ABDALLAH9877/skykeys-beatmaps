@@ -36,10 +36,10 @@
 		{"time": 5.5, "x": 2.0},
 		{"time": 6.0, "x": 2.0},
 		{"time": 8.0, "x": 0.0}
-	]
+	],
 	"modes": [
-	{"mode": "keyboard", "start": 0.0, "end": 2.0, "lanes": 4},
-	{"mode": "combined", "start": 2.0, "end": 7.0, "lanes": 3},
-	{"mode": "mouse", "start": 7.0, "end": 10.0}
-]
+		{"mode": "keyboard", "start": 0.0, "end": 2.0, "lanes": 4},
+		{"mode": "combined", "start": 2.0, "end": 7.0, "lanes": 3},
+		{"mode": "mouse", "start": 7.0, "end": 10.0}
+	]
 }
